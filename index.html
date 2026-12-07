@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ruang Coding — Wujudkan Ide Menjadi Karya Digital</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="nav-left">
+        <button class="hamburger" id="hamburgerBtn" aria-label="Buka menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <a href="#beranda" class="brand">
+          <span class="brand-icon">&lt;/&gt;</span>
+          <span class="brand-text">Ruang <span>Coding</span></span>
+        </a>
+      </div>
+
+      <div class="nav-right">
+        <button class="icon-btn" aria-label="Cari">🔍</button>
+        <a href="login.html" class="link-masuk">Daftar</a>
+        <a href="login.html" class="btn-login">Masuk</a>
+      </div>
+    </div>
+  </header>
+        <nav class="nav-links" id="navMenu">
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Tentang Kami</a>
+        <a href="#fitur">Kelas</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+<div class="nav-overlay" id="navOverlay"></div>
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge-pill">⚡ Belajar • Coding • Berkembang</div>
+          <h1>
+            Ruang <span>Coding</span><br />
+            Wujudkan Ide<br />
+            Menjadi <span>Karya Digital!</span>
+          </h1>
+          <p class="hero-desc">
+            Belajar pemrograman dari nol dengan materi yang mudah dipahami, panduan praktis, dan latihan coding untuk membangun kemampuanmu menjadi developer.
+          </p>
+          <div class="hero-actions">
+            <a href="#paket" class="btn-primary">🚀 Mulai Belajar →</a>
+            <a href="#fitur" class="btn-secondary">▶ Pelajari Lebih Lanjut</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" id="tentang">
+          <span class="floating-tag tag-html">HTML</span>
+          <span class="floating-tag tag-css">CSS</span>
+          <span class="floating-tag tag-js">JS</span>
+          <span class="floating-tag tag-code">&lt;/&gt;</span>
+
+          <div class="laptop-mock">
+            <div class="laptop-screen">
+              <div class="code-line l1"></div>
+              <div class="code-line l2"></div>
+              <div class="code-line l3"></div>
+              <div class="code-line l4"></div>
+              <div class="code-line l5"></div>
+            </div>
+            <div class="laptop-base"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FITUR UNGGULAN -->
+    <section class="features" id="fitur">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Fitur <span>Unggulan</span></h2>
+          <p>Kenapa memilih Ruang Coding?</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon icon-purple">📖</div>
+            <div>
+              <h3>Materi Pembelajaran</h3>
+              <p>Belajar pemrograman dari dasar hingga mahir.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-green">&lt;/&gt;</div>
+            <div>
+              <h3>Praktik Coding</h3>
+              <p>Asah kemampuan melalui proyek nyata.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-orange">👥</div>
+            <div>
+              <h3>Komunitas Developer</h3>
+              <p>Berbagi pengalaman dan belajar bersama.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-blue">🏆</div>
+            <div>
+              <h3>Pengembangan Skill</h3>
+              <p>Bangun portofolio dan tingkatkan kemampuanmu.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING / PAKET -->
+    <section class="pricing" id="paket">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Pilih Paket yang Sesuai</h2>
+          <p>Mulai perjalanan coding-mu dengan paket terbaik!</p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- CARD BASIC -->
+          <article class="price-card card-basic">
+            <span class="popular-badge">Populer</span>
+            <div class="price-header">
+              <div class="plan-icon icon-sky">⚡</div>
+              <div>
+                <h3>Basic</h3>
+                <p>Cocok untuk pemula yang ingin mulai belajar coding.</p>
+              </div>
+            </div>
+
+            <div class="price-tag">
+              <span class="amount">$39</span>
+              <div class="cents">
+                <span>99</span>
+                <small>/mo</small>
+              </div>
+            </div>
+
+            <ul class="benefit-list">
+              <li><span class="check check-sky">✓</span> Speed Up to 25Mbps</li>
+              <li><span class="check check-sky">✓</span> Unlimited Download Policy</li>
+              <li><span class="check check-sky">✓</span> 24/7 Free Support</li>
+              <li><span class="check check-sky">✓</span> Virus Scanning &amp; Prevention</li>
+            </ul>
+
+            <a href="#kontak" class="btn-buy buy-sky">BUY NOW</a>
+          </article>
+
+          <!-- CARD PREMIUM -->
+          <article class="price-card card-premium">
+            <div class="price-header">
+              <div class="plan-icon icon-violet">👑</div>
+              <div>
+                <h3>Premium</h3>
+                <p>Untuk profesional yang membutuhkan performa terbaik.</p>
+              </div>
+            </div>
+
+            <div class="price-tag">
+              <span class="amount">$59</span>
+              <div class="cents">
+                <span>99</span>
+                <small>/mo</small>
+              </div>
+            </div>
+
+            <ul class="benefit-list">
+              <li><span class="check check-violet">✓</span> Speed Up to 25Mbps</li>
+              <li><span class="check check-violet">✓</span> Unlimited Download Policy</li>
+              <li><span class="check check-violet">✓</span> 24/7 Free Support</li>
+              <li><span class="check check-violet">✓</span> Virus Scanning &amp; Prevention</li>
+            </ul>
+
+            <a href="#kontak" class="btn-buy buy-violet">BUY NOW</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="kontak">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Ruang Coding</h4>
+          <p>Tempat terbaik untuk belajar coding<br> dan mengembangkan skill.</p>
+        </div>
+        <div>
+          <h4>About</h4>
+          <p>Ruang Coding (Tempat Belajar Coding)<br />Ayo Masuk Sekarang</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>Email: admin@ruangcoding.com<br />Telp: +62 812 3456 7890</p>
+        </div>
+         <div>
+          <h4>Alamat:</h4>
+          <p>Lampung, Indonesia</p>
+          <p>Kode Pos: 35353</p>
+        </div>
+      </div>
+
+    <div class="social-icons">
+      <a href="#" class="social-icon" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" class="social-icon" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#" class="social-icon" target="_blank"><i class="fa-brands fa-telegram"></i></a>
+      <a href="#" class="social-icon" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+
+      <p class="copyright">© 2026. Ruang Coding. All Rights Reserved 💙</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
