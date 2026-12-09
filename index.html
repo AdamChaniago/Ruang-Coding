@@ -23,11 +23,31 @@
         </a>
       </div>
 
-      <div class="nav-right">
-        <button class="icon-btn" aria-label="Cari">🔍</button>
+     <div class="nav-right">
+        <button type="button" id="searchBtn" class="icon-btn" aria-label="Cari">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        </button>
         <a href="login.html" class="link-masuk">Daftar</a>
         <a href="login.html" class="btn-login">Masuk</a>
       </div>
+    </div>
+  </header>
+
+  <div class="search-bar" id="searchBar" aria-hidden="true">
+    <div class="container search-inner">
+      <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
+      <input
+        type="search"
+        id="searchInput"
+        class="search-input"
+        placeholder="Cari materi, fitur, atau paket belajar (misal: HTML, CSS, JS, harga)..."
+        autocomplete="off"
+      />
+      <button type="button" id="closeSearchBtn" class="search-close-btn" aria-label="Tutup pencarian">
+        &times;
+      </button>
+    </div>
+  </div>
     </div>
   </header>
         <nav class="nav-links" id="navMenu">
@@ -219,6 +239,7 @@
       <a href="#" class="social-icon" target="_blank"><i class="fa-brands fa-twitter"></i></a>
       <a href="#" class="social-icon" target="_blank"><i class="fa-brands fa-telegram"></i></a>
       <a href="#" class="social-icon" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+      <a href="#" class="social-icon" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
     </div>
 
       <p class="copyright">© 2026. Ruang Coding. All Rights Reserved 💙</p>
