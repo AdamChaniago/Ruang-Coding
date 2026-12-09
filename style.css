@@ -203,6 +203,30 @@ a {
   transition: all 0.2s ease;
 }
 
+.mobile-search-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: calc(100% - 44px);
+  margin-top: 6px;
+  padding: 11px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  background: rgba(56, 189, 248, 0.14);
+  color: #e0f2fe;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.mobile-search-trigger:hover {
+  background: rgba(56, 189, 248, 0.24);
+  border-color: #38bdf8;
+  color: #ffffff;
+}
+
 .link-masuk,
 .btn-login {
   display: inline-flex;
@@ -752,6 +776,11 @@ div[id="tentang"] {
 
 /* TAMPILAN LAPTOP / DESKTOP */
 @media (min-width: 768px) {
+
+  .mobile-search-trigger {
+    display: none;
+  }
+
   .hamburger {
     display: none;
   }
@@ -808,10 +837,10 @@ div[id="tentang"] {
     transition: all 0.2s ease;
   }
 
-.icon-btn:hover {
-  color: #38bdf8;
-  border-color: #38bdf8;
-  background: rgba(56, 189, 248, 0.14);
+ .icon-btn:hover {
+    color: #38bdf8;
+    border-color: #38bdf8;
+    background: rgba(56, 189, 248, 0.14);
   }
 
   .hero {

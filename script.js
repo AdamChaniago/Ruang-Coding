@@ -19,7 +19,7 @@
       link.addEventListener("click", closeMenu);
     });
 
-    const searchBtn = document.getElementById("searchBtn");
+const searchBtn = document.getElementById("searchBtn");
 const searchBar = document.getElementById("searchBar");
 const searchInput = document.getElementById("searchInput");
 const closeSearchBtn = document.getElementById("closeSearchBtn");
@@ -73,5 +73,18 @@ if (searchInput) {
         document.getElementById("features")?.scrollIntoView({ behavior: "smooth" });
       }
     }
+  });
+}
+
+// MobileSearch
+
+const mobileSearchBtn = document.getElementById("mobileSearchBtn");
+
+if (mobileSearchBtn) {
+  mobileSearchBtn.addEventListener("click", () => {
+    closeMenu();
+    setTimeout (() => {
+      openSearch();
+    }, 150);
   });
 }
