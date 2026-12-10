@@ -212,3 +212,24 @@ if (forgotPasswordBtn) {
     );
   });
 }
+
+// PELAJARAN HTML
+
+const learningCards = document.querySelectorAll(".learning-card");
+const featureCards = document.querySelectorAll(".feature-card[data-target]");
+
+learningCards.forEach((card) => {
+  card.addEventListener("click", () => {
+    learningCards.forEach((item) => item.classList.remove("is-active"));
+    card.classList.add("is-active");
+  });
+});
+
+featureCards.forEach((card) => {
+  card.addEventListener("click", () => {
+    const targetUrl = card.dataset.target;
+    if (targetUrl) {
+      window.location.href = targetUrl;
+    }
+  });
+});

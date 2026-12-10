@@ -971,6 +971,8 @@ div[id="tentang"] {
   margin-top: -2px;
 }
 
+/* PELAJARAN HTML */
+
 .link-forgot {
   background: none;
   border: none;
@@ -983,6 +985,60 @@ div[id="tentang"] {
 .link-forgot:hover {
   color: #38bdf8;
   text-decoration: underline;
+}
+
+.learning-section {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 48px 20px;
+}
+
+.learning-header {
+  margin-bottom: 24px;
+}
+
+.learning-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.learning-card {
+  padding: 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.learning-step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin-bottom: 12px;
+  border-radius: 50%;
+  font-weight: 700;
+}
+
+.learning-card.is-active {
+  border-color: #2563eb;
+  background-color: rgba(37, 99, 235, 0.25);
+}
+
+.learning-detail {
+  margin-top: 20px;
+  padding: 18px 20px;
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.8);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  color: #e2e8f0;
+}
+
+@media (max-width: 768px) {
+  .learning-list {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* TAMPILAN LAPTOP / DESKTOP */
