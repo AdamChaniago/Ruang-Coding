@@ -1,73 +1,121 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masuk &amp; Daftar — Ruang Coding</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body class="login-layout">
+  <main class="login-container">
+    <div class="login-box">
+      <h2 class="logo2" id="authTitle">Masuk</h2>
+      <p class="auth-subtitle" id="authSubtitle">Masuk ke akun Ruang Coding kamu</p>
 
-    <div class="login-container">
-        <div class="login-box">
-        <h2 class="logo2">Sign In</h2>
+      <div class="social-auth">
+        <button type="button" class="btn google" id="googleLoginBtn">
+          <i class="fa-brands fa-google" aria-hidden="true"></i>
+          <span>Lanjutkan dengan Google</span>
+        </button>
+        <button type="button" class="btn facebook" id="facebookLoginBtn">
+          <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+          <span>Lanjutkan dengan Facebook</span>
+        </button>
+        <button type="button" class="btn github" id="githubLoginBtn">
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
+          <span>Lanjutkan dengan GitHub</span>
+        </button>
+      </div>
 
-        <button class="btn goggle">Login With Goggle</button>
-        <button class="btn facebook">Login With Facebook</button>
-        <button class="btn github">Login With Github</button>
+      <div class="divider"><span>atau</span></div>
 
-        <p class="divider">-------or-------</p>
+      <form class="auth-form" id="authForm">
+        <label for="email" class="sr-only">Email</label>
+        <input
+          type="email"
+          name="email"
+          id="email"
+          class="auth-input"
+          placeholder="Email"
+          required
+        />
 
-        <input type="email" name="email" id="email" placeholder="Email" required>
-        <input type="password" placeholder="Password" name="password" id="password" autocomplete="new-password" required>
-
-        <button class="btn primary">Sign In</button>
-
-        <p class="Back-Home">
-            <a href="index.html">Kembali Ke Home</a>
-        </p>
-    </div>
-    </div>
-
-<!--FOOTER-->
-
-  <footer id="contact">
-    <div class="wrapper">
-      <div class="footer-content">
-
-        <div class="footer-section">
-          <h3>Ruang Coding</h3>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia, sed.</p>
+        <label for="password" class="sr-only">Password</label>
+        <div class="password-wrapper">
+          <input
+            type="password"
+            name="password"
+            id="password"
+            class="auth-input password-input"
+            placeholder="Password"
+            autocomplete="current-password"
+            required
+          />
+          <button
+            type="button"
+            class="toggle-password-btn"
+            id="togglePasswordBtn"
+            aria-label="Tampilkan kata sandi"
+            aria-pressed="false"
+          >
+            <i class="fa-regular fa-eye" id="togglePasswordIcon" aria-hidden="true"></i>
+          </button>
         </div>
 
-         <div class="footer-section">
-          <h3>About</h3>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia, sed.</p>
+        <div class="forgot-password-row">
+          <button type="button" class="link-forgot" id="forgotPasswordBtn">Lupa kata sandi?</button>
         </div>
 
-         <div class="footer-section">
-          <h3>Alamat</h3>
-          <p>Alamat: Desa Wiyono, Pesawaran, Lampung</p>
+        <button type="submit" class="btn primary" id="authSubmitBtn">Masuk</button>
+      </form>
+
+      <p class="auth-switch">
+        <span id="switchText">Belum punya akun?</span>
+        <button type="button" class="link-switch" id="switchModeBtn">Daftar di sini</button>
+      </p>
+
+      <p class="Back-Home">
+        <a href="index.html">← Kembali ke Beranda</a>
+      </p>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="kontak">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Ruang Coding</h4>
+          <p>Tempat terbaik untuk belajar coding<br> dan mengembangkan skill.</p>
+        </div>
+        <div>
+          <h4>About</h4>
+          <p>Ruang Coding (Tempat Belajar Coding)<br />Ayo Masuk Sekarang</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>Email: admin@ruangcoding.com<br />Telp: +62 812 3456 7890</p>
+        </div>
+        <div>
+          <h4>Alamat:</h4>
+          <p>Lampung, Indonesia</p>
           <p>Kode Pos: 35353</p>
         </div>
-
-         <div class="footer-section">
-          <h3>Sosial</h3>
-          <ul>
-            <li><a href="#youtube">Youtube: DAMWEB</a></li>
-            <li><a href="#twitter">Twitter: DAM_WEB13</a></li>
-            <li><a href="#instagram">Instagram: Adam_133</a></li>
-          </ul>
-        </div>
       </div>
-    </div>
 
-<!--COPRYRIGHT--> 
-    <div class="copyright">
-      <div class="wrapper">
-        <p>&copy; 2026. <b>Ruang Coding</b> All Rights Deserved</p>
+      <div class="social-icons">
+        <a href="#" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+        <a href="#" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
       </div>
+
+      <p class="copyright">© 2026. Ruang Coding. All Rights Reserved 💙</p>
     </div>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
