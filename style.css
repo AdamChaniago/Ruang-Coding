@@ -714,7 +714,7 @@ a {
   justify-content: center;
   align-items: center;
   margin-top: 28px;
-  gap: 14px;
+  gap: 25px;
 }
 
 .social-icon {
@@ -1167,6 +1167,11 @@ div[id="tentang"] {
 
   .price-header p {
     min-height: 2.7rem;
+  }
+
+  .social-icons {
+    gap: 30px;
+    margin-top: 28px;
   }
 
   .social-icon {
