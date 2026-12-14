@@ -217,17 +217,28 @@ if (forgotPasswordBtn) {
 
 const learningCards = document.querySelectorAll(".learning-card");
 const featureCards = document.querySelectorAll(".feature-card[data-target]");
+const learningDetail = document.getElementById("learningDetail");
 
-learningCards.forEach((card) => {
+const materiRingkasan = [
+  "01 — HTML Dasar: Struktur halaman, heading, paragraf, link, tombol, dan semantik.",
+  "02 — CSS Layout & Posisi: Box model, flex, inline-flex, position, z-index, dan media query.",
+  "03 — JavaScript Dasar: Memilih elemen, event klik, manipulasi class, dan logika dasar."
+];
+
+learningCards.forEach((card, index) => {
   card.addEventListener("click", () => {
     learningCards.forEach((item) => item.classList.remove("is-active"));
     card.classList.add("is-active");
+
+    if (learningDetail && materiRingkasan[index]) {
+      learningDetail.textContent = materiRingkasan[index];
+    }
   });
 });
 
 featureCards.forEach((card) => {
   card.addEventListener("click", () => {
-    const targetUrl = card.dataset.target;
+    const targetUrl = card.dataset.target?.trim();
     if (targetUrl) {
       window.location.href = targetUrl;
     }
