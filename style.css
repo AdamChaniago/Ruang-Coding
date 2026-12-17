@@ -1041,13 +1041,14 @@ div[id="tentang"] {
   .nav-links {
     flex-direction: column;
     justify-content: flex-start;
-    align-items: center;
+    align-items: stretch;
+    top: 0;
     left: 0;
     width: 76%;
     max-width: 300px;
     height: 100vh;
     background: #172a54;
-    padding: 24px 0;
+    padding: 20px 0 24px;
     z-index: 100;
     transform: translateX(-100%);
     box-shadow: 6px 0 24px rgba(2, 6, 23, 0.45);
@@ -1087,11 +1088,11 @@ div[id="tentang"] {
 
   .mobile-search-trigger {
     display: inline-flex;
+    align-self: center;
     align-items: center;
-    justify-content: center;
     gap: 8px;
     width: calc(100% - 44px);
-    margin-top: 14px;
+    margin-top: 12px;
     padding: 11px 16px;
     border-radius: 999px;
     border: 1px solid rgba(56, 189, 248, 0.45);
