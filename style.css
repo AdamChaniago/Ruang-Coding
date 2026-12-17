@@ -1053,7 +1053,6 @@ div[id="tentang"] {
     transform: translateX(-100%);
     box-shadow: 6px 0 24px rgba(2, 6, 23, 0.45);
     gap: 30px;
-    overflow-y: auto;
   }
 
   .nav-links.active {
@@ -1088,6 +1087,7 @@ div[id="tentang"] {
 
   .mobile-search-trigger {
     display: inline-flex;
+    justify-content: center;
     align-self: center;
     align-items: center;
     gap: 8px;
