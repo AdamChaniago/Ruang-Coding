@@ -15,7 +15,7 @@ body {
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   background: radial-gradient(circle at 20% 10%, #102a73 0%, #060b24 45%, #030614 100%);
   color: #f8fafc;
-  line-height: 1.5;
+  line-height: 1.6;
   overflow-x: hidden;
 }
 
@@ -55,48 +55,46 @@ div[id="tentang"] {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 68px;
-  min-height: 68px;
+  min-height: 65px;
 }
 
 .nav-left {
   display: flex;
   align-items: center;
-  gap: 12px;
   flex-shrink: 0;
 }
 
 .nav-right {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 20px;
 }
 
 .hamburger {
   display: none;
-  justify-content: center;
-  background: transparent;
   flex-direction: column;
-  gap: 4px;
-  height: 36px;
-  width: 36px;
   border: none;
+  background: transparent;
+  gap: 4px;
+  width: 36px;
+  height: 36px;
+  justify-content: center;
+  align-items: center;
   cursor: pointer;
 }
 
 .hamburger span {
   display: block;
   width: 22px;
-  height: 2.5px;
-  border-radius: 0.2px;
+  height: 2.2px;
+  border-radius: 999px;
   background: #ffffff;
 }
 
 .brand {
   display: inline-flex;
+  gap: 4px;
   align-items: center;
-  white-space: nowrap;
-  gap: 8px;
   color: #ffffff;
   font-weight: 700;
   font-size: 1.15rem;
@@ -113,21 +111,15 @@ div[id="tentang"] {
 
 .nav-links {
   position: fixed;
+  display: flex;
+  z-index: 60;
   top: 0;
   left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 28px;
-  width: auto;
-  max-width: none;
   height: 68px;
-  background: transparent;
-  padding: 0;
-  z-index: 60;
-  box-shadow: none;
-  transition: 0.28s ease;
+  gap: 30px;
+  align-items: center;
+  transform: translateX(-50%);
+  transition: all 0.28s ease;
 }
 
 .nav-links a {
@@ -174,7 +166,6 @@ div[id="tentang"] {
 .btn-login {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
   font-size: 0.9rem;
   font-weight: 600;
   line-height: 1.2;
@@ -190,6 +181,7 @@ div[id="tentang"] {
 .btn-login:hover {
   background: linear-gradient(135deg, #7dd3fc, #3b82f6);
 }
+
 .mobile-search-trigger {
   display: none;
 }
@@ -1044,6 +1036,10 @@ div[id="tentang"] {
 
   .icon-btn {
     display: none;
+  }
+
+  .btn-login {
+    line-height: 1;
   }
 
   .nav-links {
