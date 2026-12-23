@@ -245,15 +245,19 @@ featureCards.forEach((card) => {
   });
 });
 
-//PRAKTIK CODING
+// PRAKTIK CODING
 
-const card = document.querySelectorAll("#practiceList .learning-card");
-const detailBox = document.getElementById("practiceDetail");
+const practiceCards = document.querySelectorAll("#practiceList .learning-card");
+const practiceDetailBox = document.getElementById("practiceDetail");
 
-  card.forEach((card) => {
+if (practiceCards.length && practiceDetailBox) {
+  practiceCards.forEach((card) => {
     card.addEventListener("click", () => {
-      card.forEach((c) => c.classList.remove("is-active"));
+      practiceCards.forEach((item) => item.classList.remove("is-active"));
       card.classList.add("is-active");
-      detailBox.textContent = card.dataset.detail || "";
+
+      const detailText = card.dataset.detail || "";
+      practiceDetailBox.innerHTML = `<p>${detailText}</p>`;
     });
   });
+}

@@ -1,54 +1,65 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Praktik Coding - Ruang Coding</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Praktik Coding Ruang-Coding</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <header class="navbar">
-        <div class="container nav-inner">
-            <a href="index.html" class="brand">
-                <span class="brand-icon">&lt;/&gt;</span>
-                <span class="brand-text">Ruang <span>Coding</span></span>
-            </a>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">&lt;/&gt;</span>
+        <span class="brand-text">Ruang <span>Coding</span></span>
+      </a>
+    </div>
+  </header>
 
-        </div>
-    </header>
+  <div class="praktik-top-wrap">
+    <div class="feature-card">
+      <div class="feature-icon icon-green">
+        <i class="fa-solid fa-code"></i>
+      </div>
+      <div>
+        <h3>Praktik Coding</h3>
+        <p>Latihan menyusun layout, responsivitas, dan interaksi langsung.</p>
+      </div>
+    </div>
 
-    <main class="learning-section">
-        <div class="learning-header">
-            <h1>Praktik <span>Coding</span></h1>
-            <p>Pilih studi kasus untuk melatih struktur HTML, CSS, dan interaksi dasar.</p>
-        </div>
+    <div id="practiceDetail" class="learning-detail">
+      <p>Susun header dengan Flexbox, pastikan tombol tidak menabrak link, dan uji di layar 768px.</p>
+    </div>
+  </div>
 
-        <div class="learning-list" id="practicelist">
-            <article class="learning-card is-active" data-detail="Susun header dengan flexbox, pastikan tombol tidak menabrak link ,dan uji di lebar 768px">
-                <span class="learning-step">1</span>
-                <h3>Header &amp; Drawer Responsif</h3>
-                <p>Fokus: Flexbox, media query, dan audit aturan yang saling menimpa</p>
-            </article>
+  <section class="learning-section" aria-labelledby="practice-title">
+    <div class="learning-header">
+      <h2 id="practice-title">Praktik Coding</h2>
+      <p>Pilih studi kasus untuk melatih struktur HTML, CSS, dan interaksi dasar.</p>
+    </div>
 
-            <article class="learning-card" data-detail="Buat grid kartu fitur/paket dengan tinggi seimbang dan efek hover yang konsisten.">
-                <span class="learning-step">2</span>
-                <h3>Grid kartu &amp; Hover State</h3>
-                <p>Fokus: CSS Grid, transisi halus, dan konsisten warna tema</p>
-            </article>
+    <div class="learning-list" id="practiceList">
+      <article class="learning-card is-active" data-detail="Susun header dengan Flexbox, pastikan tombol tidak menabrak link, dan uji di lebar 768px.">
+        <span class="learning-step">01</span>
+        <h3>Header &amp; Hover state</h3>
+        <p>Fokus: Flexbox, media query, dan audit aturan yang saling menimpa.</p>
+      </article> 
 
-            <article class="learning-card" data-detail="Rancang landing page 1 unit properti: foto, spesifikasi singkat , lokasi, dan tombol WhatsApp">
-                <span class="learning-step">3</span>
-                <h3>Mini Landing Page Properti</h3>
-                <p>Fokus: struktur CTA yan jelas untuk klien survey unit.</p>
-            </article>
-        </div>
+      <article class="learning-card" data-detail="Buat grid kartu fitur/paket dengan seimbang dan efek hover yang konsisten.">
+        <span class="learning-step">02</span>
+        <h3>Grid kartu &amp; Hover state</h3>
+        <p>Fokus: CSS Grid, transisi halus, dan konsisten warna tema.</p>
+      </article>
 
-        <div class="learning-detail" id="practiceDetail">
-            Susun header dengan Flexbox, pastikan tombol tidak menabrak link, dan uji di lebar 768px.
-        </div>
-    </main>
-    
+      <article class="learning-card" data-detail="Rancang Landing page 1 unit properti: foto, spesifikasi singkat, lokasi, dan tombol WhatsApp">
+        <span class="learning-step">03</span>
+        <h3>Mini Landing Page Properti</h3>
+        <p>Fokus: struktur CTA yang jelas klien survey unit.</p>
+      </article>
+    </div>
+  </section>
+
     <!-- FOOTER -->
   <footer class="footer" id="kontak">
     <div class="container">
@@ -83,7 +94,5 @@
     </div>
   </footer>
   <script src="script.js"></script>
-</body>
-</html>
 </body>
 </html>

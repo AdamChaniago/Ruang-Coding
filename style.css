@@ -1012,13 +1012,16 @@ div[id="tentang"] {
   text-align: center;
 }
 
-.materi-top-wrap {
+.materi-top-wrap,
+.praktik-top-wrap {
   max-width: 1080px;
   margin: 28px auto 0;
   padding: 0 20px;
+  box-sizing: border-box;
 }
 
-.materi-top-wrap .feature-card {
+.materi-top-wrap .feature-card,
+.praktik-top-wrap .feature-card {
   justify-content: center;
   text-align: center;
 }
