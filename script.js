@@ -244,3 +244,16 @@ featureCards.forEach((card) => {
     }
   });
 });
+
+//PRAKTIK CODING
+
+const card = document.querySelectorAll("#practiceList .learning-card");
+const detailBox = document.getElementById("practiceDetail");
+
+  card.forEach((card) => {
+    card.addEventListener("click", () => {
+      card.forEach((c) => c.classList.remove("is-active"));
+      card.classList.add("is-active");
+      detailBox.textContent = card.dataset.detail || "";
+    });
+  });
