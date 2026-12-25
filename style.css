@@ -54,20 +54,20 @@ div[id="tentang"] {
 .nav-inner {
   display: flex;
   min-height: 68px;
-  align-items: center;
   justify-content: space-between;
+  align-items: center;
 }
 
 .nav-left {
   display: flex;
   align-items: center;
-  color: #ffffff;
+  gap: 8px;
 }
 
 .nav-right {
   display: flex;
-  align-items: center;
   gap: 20px;
+  align-items: center;
 }
 
 .hamburger span {
@@ -83,11 +83,11 @@ div[id="tentang"] {
   flex-direction: column;
   background: transparent;
   gap: 4px;
-  height: 36px;
-  width: 36px;
-  border: none;
   align-items: center;
+  width: 36px;
+  height: 36px;
   justify-content: center;
+  border: none;
   cursor: pointer;
 }
 
@@ -111,12 +111,12 @@ div[id="tentang"] {
 .nav-links {
   position: fixed;
   display: flex;
-  z-index: 60;
   top: 0;
   left: 50%;
+  z-index: 60;
   transform: translateX(-50%);
   height: 68px;
-  gap: 30px;
+  gap: 28px;
   align-items: center;
   transition: 0.28s ease;
 }
@@ -261,7 +261,6 @@ div[id="tentang"] {
 .badge-pill {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
   padding: 6px 14px;
   border-radius: 999px;
   background: rgba(37, 99, 235, 0.25);
@@ -340,7 +339,7 @@ div[id="tentang"] {
   position: relative;
   width: 100%;
   max-width: 480px;
-  height: 320px;
+  height: 330px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -394,7 +393,7 @@ div[id="tentang"] {
 }
 
 .tag-html {
-  top: 14px;
+  top: 30px;
   left: 34px;
   background: #f97316;
   color: #ffffff;
@@ -1144,6 +1143,21 @@ div[id="tentang"] {
 
   .laptop-mock {
     transform: none;
+  }
+
+  .tag-html {
+    top: 14px;
+    left: 20px;
+  }
+
+  .tag-js {
+    top: 78px;
+    right: 1px;
+  }
+
+  .tag-code {
+    bottom: 8px;
+    right: 14px;
   }
 
   /* Fitur & Pricing Mobile */
