@@ -1025,6 +1025,39 @@ div[id="tentang"] {
   text-align: center;
 }
 
+/* MATERI PAGE */
+
+.materi-padge {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 28px 20px 64px;
+}
+
+.materi-item {
+  background: rgba(255, 255, 255, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 20px 22px;
+  margin-top: 18px;
+}
+
+.materi-item pre {
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.01);
+  border-radius: 8px;
+  padding: 14px;
+  overflow-x: auto;
+  margin-top: 12px;
+}
+
+.materi-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+  margin-top: 28px;
+}
+
 /* =========================================
    3. TAMPILAN LAYAR KECIL (HP / TABLET <= 768px)
    ========================================= */
