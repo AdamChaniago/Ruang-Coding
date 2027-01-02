@@ -979,10 +979,19 @@ div[id="tentang"] {
 }
 
 .learning-card {
+  position: relative;
   padding: 20px;
   border: 1px solid #e2e8f0;
   border-radius: 12px;
   cursor: pointer;
+}
+
+.learning-card .card-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  box-sizing: border-box;
 }
 
 .learning-step {
